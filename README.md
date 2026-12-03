@@ -1,53 +1,54 @@
-<a href="https://www.instagram.com/karliukena/" target="_blank" rel="nofollow"><img align="right" alt="Mindauga's Karla Instagram" width="25px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" /></a><a href="mailto:mindaugaskarla@gmail.com" target="_blank" rel="nofollow"><img align="right" alt="Mindaugas's Karla email" width="25px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.12.4/icons/gmail.svg" /></a><a href="https://www.linkedin.com/in/mindaugas-karla/" target="_blank" rel="nofollow"><img align="right" alt="Mindauga's Karla Linkdein" width="25px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" /></a>
+# Mindaugas Karla
 
+**PHP & WordPress Developer | Independent App Developer | Videographer**
 
+Based in Lithuania, I work across software development and visual storytelling. I specialize in PHP, custom WordPress development and building practical web applications, alongside video production for sports, events and documentary-style content.
 
+## Software Development
 
-### Hi there, welcome to my Github! 👋
+My development work focuses on solving real-world problems through custom software, from responsive websites and WordPress extensions to standalone applications.
 
-One of the many aspects I have enjoyed about my job is the ability to manage my time by myself. If you asked me what I could do without being paid, it would be something that would leave some mark on the world. Not necessarily major impact but even a small achievement would be great. We can make the world a better place by helping each other. Working as a community, we are bound to achieve more and, therefore, provide more.
+- Custom PHP development and database-driven web applications
+- WordPress plugins, integrations and tailored functionality
+- Responsive front-end development
+- Independent application development and workflow tools
 
-⚡ Specializing in PHP web development.
-Small to large scale websites, responsive designs and custom made applications beyond ordinary framework.
+### Technologies
 
-### 💻 Specialities 
-- HTML5, CSS3
-- JavaScript, jQuery
-- PHP
-- MySQL
-- Git
+| Area | Technologies |
+| --- | --- |
+| Back end | PHP, MySQL |
+| Front end | HTML5, CSS3, JavaScript, jQuery |
+| CMS | WordPress |
+| Version control | Git, GitHub |
 
+## Independent Projects
 
-### 🌱 I'm currently learning
-- React.js
-- Angular.js
-- Python
-- also joined Udacity Front-End program to re-check my skills.
+I have completed seven applications, with a focus on practical tools and everyday workflows.
 
-I’m looking to collaborate with people who are enthusiastic about Web Development, Javascript, Data Mining and related areas. 
-Looking for opportunities, to be a part of exciting projects, digital marketing and software development.
+Selected examples of my development work include:
 
+- **Finance & production management** — an application combining financial and production workflows, with over 300 features.
+- **Instagram Manager** — a custom application focused on Instagram management.
+- **SendGrid Email Extension (SegmentLab)** — a custom WordPress plugin for SendGrid email integration.
 
+This is a selection of my work rather than a complete application portfolio.
 
-<!--
-**mindaugas-karla/mindaugas-karla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Video Production
 
-React.js, Angular.js.
+Alongside software development, I work as a videographer, drone operator and video editor. My production experience spans action sports, live events, rally and documentary-style storytelling.
 
+- Sports and wakeboarding cinematography
+- Event coverage and promotional content
+- Rally and documentary-style production
+- Aerial cinematography, editing and color grading
 
-🌱 I’m currently learning Web Development frameworks like React.js, Node.js and then completing the MERN stack.
+My production toolkit includes the Sony FX30, DJI Air 2S, Adobe Premiere Pro and Lightroom.
 
-- 📫 How to reach me: ...
+## Approach
 
+I value practical solutions, independent thinking and attention to detail. Whether developing software or producing a film, my goal is to create something purposeful, functional and thoughtfully executed.
 
-Here are some ideas to get you started:
+## Connect
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/mindaugas-karla/) · [Instagram](https://www.instagram.com/karliukena/) · [Email](mailto:mindaugaskarla@gmail.com)
